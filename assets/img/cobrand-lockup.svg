@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
 <rect width="1600" height="700" fill="#EFEAE0"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#C85A32">FIG 09.1 — CO-BRAND LOCKUP</text>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#C85A32" font-weight="700">FIG 09.1 — CO-BRAND LOCKUP</text>
 <text x="64" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#3B3C36" text-anchor="start" font-weight="400">CORRECT — HORIZONTAL</text>
 <polygon points="115,154 148,226 82,226" fill="#3B3C36"/>
 <text textLength="300" lengthAdjust="spacingAndGlyphs" x="200" y="222" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="96" letter-spacing="-3" fill="#3B3C36" text-anchor="start" font-weight="700">OROGEN</text>
@@ -24,4 +24,5 @@
 <line x1="880" y1="400" x2="1536" y2="580" stroke="#C85A32" stroke-width="4"/>
 <text x="900" y="620" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#C85A32" text-anchor="start" font-weight="400">PROHIBITED — EQUAL SIZING</text>
 <text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">MIN. WIDTH 120 PX DIGITAL / 40 MM PRINT · CLEAR SPACE 1 PORTAL-HEIGHT AROUND COMPOSITE</text>
+<polygon points="40,34 54,56 26,56" fill="#C85A32"/><rect x="0" y="682" width="1600" height="6" fill="#3B3C36"/><rect x="0" y="688" width="1600" height="6" fill="#7A8450"/><rect x="0" y="694" width="1600" height="6" fill="#C85A32"/>
 </svg>

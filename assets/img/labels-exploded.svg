@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img">
 <rect width="1600" height="1100" fill="#EFEAE0"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#C85A32">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#C85A32" font-weight="700">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
 <path d="M650 120 L760 120 L800 90 L840 120 L950 120 L1040 190 L990 260 L950 240 L950 420 L650 420 L650 240 L610 260 L560 190 Z" fill="none" stroke="#3B3C36" stroke-width="2"/>
 <text x="800" y="470" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="middle" font-weight="400">GARMENT — OROGEN SHELL</text>
 <line x1="700" y1="180" x2="420" y2="540" stroke="#3B3C36" stroke-width="1" stroke-dasharray="4 4"/>
@@ -27,4 +27,5 @@
 <text x="64" y="940" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">STITCH: 12 PER INCH · FLATLOCK AT SEAMS · BARTACK INDICATED BY HAIRLINES</text>
 <text x="64" y="970" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">QUALITY GATE: LABEL CENTRED ±1 MM · HEM PORTAL STRAIGHT, NOT SKEWED · NO THREAD TAIL</text>
 <text x="64" y="1040" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">CARE: WASH COLD · LINE DRY · NO SOFTENER</text>
+<polygon points="40,34 54,56 26,56" fill="#C85A32"/><rect x="0" y="1082" width="1600" height="6" fill="#3B3C36"/><rect x="0" y="1088" width="1600" height="6" fill="#7A8450"/><rect x="0" y="1094" width="1600" height="6" fill="#C85A32"/>
 </svg>

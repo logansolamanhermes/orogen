@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
 <rect width="1600" height="900" fill="#EFEAE0"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#C85A32">FIG 03.2 — TECTONIC STRATA · SPECIMEN</text>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#C85A32" font-weight="700">FIG 03.2 — TECTONIC STRATA · SPECIMEN</text>
 <path d="M 64,202 L 128,218 L 192,226 L 256,224 L 320,215 L 384,204 L 448,196 L 512,192 L 576,193 L 640,194 L 704,193 L 768,185 L 832,171 L 896,153 L 960,136 L 1024,126 L 1088,125 L 1152,136 L 1216,153 L 1280,174 L 1344,191 L 1408,201 L 1472,204 L 1536,202" fill="none" stroke="#3B3C36" stroke-width="1" opacity="0.12"/>
 <path d="M 64,303 L 128,301 L 192,290 L 256,275 L 320,260 L 384,251 L 448,247 L 512,247 L 576,247 L 640,244 L 704,235 L 768,223 L 832,209 L 896,200 L 960,200 L 1024,209 L 1088,228 L 1152,250 L 1216,270 L 1280,284 L 1344,289 L 1408,286 L 1472,279 L 1536,272" fill="none" stroke="#3B3C36" stroke-width="1" opacity="0.12"/>
 <path d="M 64,361 L 128,343 L 192,324 L 256,309 L 320,301 L 384,299 L 448,302 L 512,303 L 576,302 L 640,295 L 704,287 L 768,280 L 832,279 L 896,287 L 960,304 L 1024,326 L 1088,348 L 1152,363 L 1216,369 L 1280,366 L 1344,355 L 1408,343 L 1472,333 L 1536,327" fill="none" stroke="#3B3C36" stroke-width="1" opacity="0.12"/>
@@ -18,4 +18,5 @@
 <polygon points="800,255 841,345 759,345" fill="#3B3C36"/>
 <text x="800" y="420" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3B3C36" text-anchor="middle" font-weight="400">CLEAR FIELD — 1 PEAK-HEIGHT</text>
 <text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">0.5 PT GRANITE HAIRLINES · 10–14% OPACITY · NO ISLAND SMALLER THAN A PEAK-HEIGHT · STRATA BEHIND TYPE</text>
+<polygon points="40,34 54,56 26,56" fill="#C85A32"/><rect x="0" y="882" width="1600" height="6" fill="#3B3C36"/><rect x="0" y="888" width="1600" height="6" fill="#7A8450"/><rect x="0" y="894" width="1600" height="6" fill="#C85A32"/>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
 <rect width="1600" height="700" fill="#EFEAE0"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#C85A32">FIG 07.1 — INDEX GLIDE · STORYBOARD</text>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#C85A32" font-weight="700">FIG 07.1 — INDEX GLIDE · STORYBOARD</text>
 <path d="M120 120 C 400 120, 520 180, 1480 180" fill="none" stroke="#C85A32" stroke-width="2"/>
 <text x="120" y="100" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C85A32" text-anchor="start" font-weight="400">CUBIC-BEZIER(.22, .61, .36, 1) — FRICTION, NOT SPRING</text>
 <text x="1536" y="100" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3B3C36" text-anchor="end" font-weight="400">MIN VELOCITY 4% · NEVER 0</text>
@@ -38,4 +38,5 @@
 <text x="1528" y="200" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C85A32" text-anchor="middle" font-weight="400">LOOP SEAM</text>
 <text x="64" y="640" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">X-AXIS ONLY · 2.4 S PER SCREEN WIDTH · SEAMLESS LOOP, NO VISIBLE RESET</text>
 <text x="64" y="670" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">TICK WEIGHT 2 PT, ACCENT, NO GLOW</text>
+<polygon points="40,34 54,56 26,56" fill="#C85A32"/><rect x="0" y="682" width="1600" height="6" fill="#3B3C36"/><rect x="0" y="688" width="1600" height="6" fill="#7A8450"/><rect x="0" y="694" width="1600" height="6" fill="#C85A32"/>
 </svg>
